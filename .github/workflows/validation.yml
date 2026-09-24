@@ -1,0 +1,82 @@
+name: Validation
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: [ '8.1', '8.2', '8.3', '8.4' ]
+    env:
+      PHPBB_BRANCH: 3.3.x
+      PHPBB_VERSION: 3.3
+      PHPBB_LANGUAGE: en_us
+    name: Validate (PHP ${{ matrix.php }})
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+      - name: Validate Composer
+        run: composer validate
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+      - name: Check PHP syntax
+        run: |
+          status=0
+          for file in $(find language ext -name '*.php'); do
+            if ! error=$(php -l "$file" 2>&1); then
+              echo "$error"
+              status=1
+            fi
+          done
+          exit $status
+      - name: Cache Composer dependencies
+        uses: actions/cache@v6
+        with:
+          path: ~/.composer/cache
+          key: composer-${{ hashFiles('composer.json') }}
+          restore-keys: composer-
+      - name: Create directories
+        run: |
+          mkdir -p $PHPBB_VERSION/$PHPBB_LANGUAGE
+          mkdir -p $PHPBB_VERSION/en/language
+          mkdir -p $PHPBB_VERSION/en/styles/prosilver/theme
+      - name: Download phpBB
+        run: git clone "https://github.com/phpbb/phpbb.git" --branch=$PHPBB_BRANCH
+      - name: Move files and directories
+        run: |
+          mv language $PHPBB_VERSION/$PHPBB_LANGUAGE
+          mv styles $PHPBB_VERSION/$PHPBB_LANGUAGE
+          mv phpbb/phpBB/language/en $PHPBB_VERSION/en/language
+          mv phpbb/phpBB/styles/prosilver/theme/en $PHPBB_VERSION/en/styles/prosilver/theme
+      - name: Install the translation validator
+        run: composer install --prefer-dist --no-interaction --no-progress
+      - name: Display the version of the translation validator
+        run: php vendor/bin/translation.php --version
+      - name: Run the translation validator
+        run: php vendor/bin/translation.php validate $PHPBB_LANGUAGE --phpbb-version=$PHPBB_VERSION --display-notices
+
+  editorconfig:
+    runs-on: ubuntu-latest
+    name: EditorConfig
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+      - name: Setup editorconfig-checker
+        uses: editorconfig-checker/action-editorconfig-checker@v3.0.0
+      - name: Run editorconfig-checker
+        run: editorconfig-checker
