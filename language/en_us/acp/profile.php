@@ -82,7 +82,7 @@ $lang = array_merge($lang, array(
 	'DISPLAY_PROFILE_FIELD_EXPLAIN'	=> 'The profile field will be shown in all locations allowed within the load settings. Setting this to “no” will hide the field from topic pages, profiles and the memberlist.',
 	'DROPDOWN_ENTRIES_EXPLAIN'		=> 'Enter your options now, every option in one line.',
 
-	'EDIT_DROPDOWN_LANG_EXPLAIN'	=> 'Please note that you are able to change your options text and also able to add new options to the end. It is not advised to add new options between existing options - this could result in wrong options assigned to your users. This can also happen if you remove options in-between. Removing options from the end result in users having assigned this item now reverting back to the default one.',
+	'EDIT_DROPDOWN_LANG_EXPLAIN'	=> 'Please note that you are able to change your options text and also able to add new options to the end. It is not advised to add new options between existing options - this could result in wrong options assigned to your users. This can also happen if you remove options in-between. Removing options from the end results in users having assigned this item now reverting back to the default one.',
 	'EMPTY_FIELD_IDENT'				=> 'Empty field identification',
 	'EMPTY_USER_FIELD_NAME'			=> 'Please enter a field name/title',
 	'ENTRIES'						=> 'Entries',
@@ -96,7 +96,7 @@ $lang = array_merge($lang, array(
 	'FIELD_DESCRIPTION_EXPLAIN'	=> 'The explanation for this field presented to the user.',
 	'FIELD_DROPDOWN'			=> 'Dropdown box',
 	'FIELD_IDENT'				=> 'Field identification',
-	'FIELD_IDENT_ALREADY_EXIST'	=> 'The chosen field identification already exist. Please choose another name.',
+	'FIELD_IDENT_ALREADY_EXIST'	=> 'The chosen field identification already exists. Please choose another name.',
 	'FIELD_IDENT_EXPLAIN'		=> 'The field identification is a name to identify the profile field within the database and the templates.',
 	'FIELD_INT'					=> 'Numbers',
 	'FIELD_IS_CONTACT'			=> 'Display field as a contact field',
@@ -135,7 +135,7 @@ $lang = array_merge($lang, array(
 	'NO_FIELD_ID'				=> 'No field id specified.',
 	'NO_FIELD_TYPE'				=> 'No Field type specified.',
 	'NO_VALUE_OPTION'			=> 'Option equal to non entered value',
-	'NO_VALUE_OPTION_EXPLAIN'	=> 'Value for a non-entry. If the field is required, the user gets an error if he choose the option selected here.',
+	'NO_VALUE_OPTION_EXPLAIN'	=> 'Value for a non-entry. If the field is required, the user gets an error if they choose the option selected here.',
 	'NUMBERS_ONLY'				=> 'Only numbers (0-9)',
 
 	'PROFILE_BASIC_OPTIONS'		=> 'Basic options',

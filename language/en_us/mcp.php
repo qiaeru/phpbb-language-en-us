@@ -96,7 +96,7 @@ $lang = array_merge($lang, array(
 	'DISPLAY_OPTIONS'			=> 'Display options',
 
 	'EMPTY_REPORT'					=> 'You must enter a description when selecting this reason.',
-	'EMPTY_TOPICS_REMOVED_WARNING'	=> 'Please note that one or several topics have been removed from the database because they were or become empty.',
+	'EMPTY_TOPICS_REMOVED_WARNING'	=> 'Please note that one or several topics have been removed from the database because they were or became empty.',
 
 	'FEEDBACK'				=> 'Feedback',
 	'FORK'					=> 'Copy',
@@ -136,7 +136,7 @@ $lang = array_merge($lang, array(
 	'LOCK_TOPICS'				=> 'Lock selected topics',
 	'LOCK_TOPICS_CONFIRM'		=> 'Are you sure you want to lock all selected topics?',
 	'LOGS_CURRENT_TOPIC'		=> 'Currently viewing logs of:',
-	'LOGIN_EXPLAIN_MCP'			=> 'To moderate this forum you must login.',
+	'LOGIN_EXPLAIN_MCP'			=> 'To moderate this forum you must log in.',
 	'LOGVIEW_VIEWPOST'			=> 'View post',
 	'LOGVIEW_VIEWTOPIC'			=> 'View topic',
 	'LOGVIEW_VIEWLOGS'			=> 'View topic log',
@@ -338,8 +338,8 @@ $lang = array_merge($lang, array(
 
 	'SEARCH_POSTS_BY_USER'				=> 'Search posts by',
 	'SELECT_ACTION'						=> 'Select desired action',
-	'SELECT_FORUM_GLOBAL_ANNOUNCEMENT'	=> 'Please select the forum you wish this global announcement to be displayed.',
-	'SELECT_FORUM_GLOBAL_ANNOUNCEMENTS'	=> 'One or more of the selected topics are global announcements. Please select the forum you wish these to be displayed.',
+	'SELECT_FORUM_GLOBAL_ANNOUNCEMENT'	=> 'Please select the forum you wish this global announcement to be displayed in.',
+	'SELECT_FORUM_GLOBAL_ANNOUNCEMENTS'	=> 'One or more of the selected topics are global announcements. Please select the forum you wish these to be displayed in.',
 	'SELECT_MERGE'						=> 'Select for merge',
 	'SELECT_TOPICS_FROM'				=> 'Select topics from',
 	'SELECT_TOPIC'						=> 'Select topic',

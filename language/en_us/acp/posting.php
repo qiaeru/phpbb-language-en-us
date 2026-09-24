@@ -89,7 +89,7 @@ $lang = array_merge($lang, array(
 		'URL'			=> 'A valid URL using any allowed protocol (http, ftp, etc… cannot be used for javascript exploits). If none is given, “http://” is prefixed to the string.',
 		'LOCAL_URL'		=> 'A local URL. The URL must be relative to the topic page and cannot contain a server name or protocol, as links are prefixed with “%s”',
 		'RELATIVE_URL'	=> 'A relative URL. You can use this to match parts of a URL, but be careful: a full URL is a valid relative URL. When you want to use relative URLs of your board, use the LOCAL_URL token.',
-		'COLOR'			=> 'A HTML color, can be either in the numeric form <samp>#FF1234</samp> or a <a href="http://www.w3.org/TR/CSS21/syndata.html#value-def-color">CSS color keyword</a> such as <samp>fuchsia</samp> or <samp>InactiveBorder</samp>',
+		'COLOR'			=> 'An HTML color, can be either in the numeric form <samp>#FF1234</samp> or a <a href="http://www.w3.org/TR/CSS21/syndata.html#value-def-color">CSS color keyword</a> such as <samp>fuchsia</samp> or <samp>InactiveBorder</samp>',
 		'ALNUM'			=> 'Characters from the latin alphabet (A-Z) and numbers.',
 		'CHOICE'		=> 'A choice of specified values, e.g. <samp>{CHOICE=spades,hearts,diamonds,clubs}</samp>. The values are treated as case-insensitive by default and can be treated case-sensitive by specifying the <samp>caseSensitive</samp> option: <samp>{CHOICE=Spades,Hearts,Diamonds,Clubs;caseSensitive}</samp>',
 		'FLOAT'			=> 'A decimal value, e.g. <samp>0.5</samp>.',
@@ -293,7 +293,7 @@ $lang = array_merge($lang, array(
 
 	'REASON_ADD'				=> 'Add report/denial reason',
 	'REASON_ADDED'				=> 'Report/denial reason successfully added.',
-	'REASON_ALREADY_EXIST'		=> 'A reason with this title already exist, please enter another title for this reason.',
+	'REASON_ALREADY_EXIST'		=> 'A reason with this title already exists, please enter another title for this reason.',
 	'REASON_DESCRIPTION'		=> 'Reason description',
 	'REASON_DESC_TRANSLATED'	=> 'Displayed reason description',
 	'REASON_EDIT'				=> 'Edit report/denial reason',

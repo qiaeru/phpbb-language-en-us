@@ -113,7 +113,7 @@ $lang = array_merge($lang, array(
 	'ACL_F_LIST_TOPICS' => 'Can see topics',
 	'ACL_F_READ'		=> 'Can read forum',
 	'ACL_F_SEARCH'		=> 'Can search the forum',
-	'ACL_F_SUBSCRIBE'	=> 'Can subscribe forum',
+	'ACL_F_SUBSCRIBE'	=> 'Can subscribe to forum',
 	'ACL_F_PRINT'		=> 'Can print topics',
 	'ACL_F_EMAIL'		=> 'Can email topics',
 	'ACL_F_BUMP'		=> 'Can bump topics',
@@ -183,7 +183,7 @@ $lang = array_merge($lang, array(
 	'ACL_A_BBCODE'		=> 'Can define BBCode tags',
 	'ACL_A_ATTACH'		=> 'Can alter attachment related settings',
 
-	'ACL_A_USER'		=> 'Can manage users<br /><em>This also includes seeing the users browser agent within the viewonline list.</em>',
+	'ACL_A_USER'		=> 'Can manage users<br /><em>This also includes seeing the users’ browser agent within the viewonline list.</em>',
 	'ACL_A_USERDEL'		=> 'Can delete/prune users',
 	'ACL_A_GROUP'		=> 'Can manage groups',
 	'ACL_A_GROUPADD'	=> 'Can add new groups',
@@ -201,7 +201,7 @@ $lang = array_merge($lang, array(
 	'ACL_A_AAUTH'		=> 'Can alter admin permission class',
 	'ACL_A_UAUTH'		=> 'Can alter user permission class',
 	'ACL_A_ROLES'		=> 'Can manage roles',
-	'ACL_A_SWITCHPERM'	=> 'Can use others permissions',
+	'ACL_A_SWITCHPERM'	=> 'Can use others’ permissions',
 
 	'ACL_A_STYLES'		=> 'Can manage styles',
 	'ACL_A_EXTENSIONS'	=> 'Can manage extensions',
@@ -212,6 +212,6 @@ $lang = array_merge($lang, array(
 	'ACL_A_EMAIL'		=> 'Can send mass email',
 	'ACL_A_BOTS'		=> 'Can manage bots',
 	'ACL_A_REASONS'		=> 'Can manage report/denial reasons',
-	'ACL_A_BACKUP'		=> 'Can backup/restore database',
+	'ACL_A_BACKUP'		=> 'Can back up/restore database',
 	'ACL_A_SEARCH'		=> 'Can manage search backends and settings',
 ));

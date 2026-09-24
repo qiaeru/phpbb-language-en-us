@@ -112,7 +112,7 @@ $lang = array_merge($lang, array(
 	'PROGRESS_BAR'							=> 'Progress bar',
 
 	'SEARCH_GUEST_INTERVAL'					=> 'Guest search flood interval',
-	'SEARCH_GUEST_INTERVAL_EXPLAIN'			=> 'Number of seconds guests must wait between searches. If one guest searches all others have to wait until the time interval passed.',
+	'SEARCH_GUEST_INTERVAL_EXPLAIN'			=> 'Number of seconds guests must wait between searches. If one guest searches all others have to wait until the time interval has passed.',
 	'SEARCH_INDEX_CREATE_REDIRECT'			=> array(
 		2	=> 'All posts up to post id %2$d have now been indexed, of which %1$d posts were within this step.',
 	),
