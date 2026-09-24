@@ -5,6 +5,7 @@
 * for the phpBB Forum Software.
 *
 * @copyright (c) phpBB Limited <https://www.phpbb.com>
+* @copyright (c) Qiaeru <https://qiaeru.com>
 * @license GNU General Public License, version 2 (GPL-2.0)
 *
 * For full copyright and license information, please see
@@ -347,7 +348,7 @@ $lang = array_merge($lang, array(
 	'SORT_DATE'							=> 'Date',
 	'SORT_IP'							=> 'IP address',
 	'SORT_WARNINGS'						=> 'Warnings',
-	'SPLIT_AFTER'						=> 'Split topic from selected post onwards',
+	'SPLIT_AFTER'						=> 'Split topic from selected post onward',
 	'SPLIT_FORUM'						=> 'Forum for new topic',
 	'SPLIT_POSTS'						=> 'Split selected posts',
 	'SPLIT_SUBJECT'						=> 'New topic title',

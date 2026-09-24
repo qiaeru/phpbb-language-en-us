@@ -1,0 +1,32 @@
+{
+	"name": "qiaeru/phpbb-language-en-us",
+	"description": "American English language pack for phpBB 3.3",
+	"type": "phpbb-language",
+	"homepage": "https://www.phpbb.com/customise/db/translation/american_english/",
+	"version": "4.17.0",
+	"license": "GPL-2.0-only",
+	"keywords": ["phpbb", "language", "translation", "american english", "us english", "en-us", "us"],
+	"authors": [
+		{
+			"name": "Qiaeru",
+			"homepage": "https://qiaeru.com"
+		}
+	],
+	"support": {
+		"issues": "https://github.com/qiaeru/phpbb-language-en-us/issues",
+		"source": "https://github.com/qiaeru/phpbb-language-en-us",
+		"docs": "https://www.phpbb.com/customise/db/translation/american_english/"
+	},
+	"require": {
+		"php": ">=8.1"
+	},
+	"require-dev": {
+		"phpbb/translation-validator": "1.6.*"
+	},
+	"extra": {
+		"language-iso": "en-us",
+		"english-name": "American English",
+		"local-name": "American English",
+		"phpbb-version": "3.3.19"
+	}
+}

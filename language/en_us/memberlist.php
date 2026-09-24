@@ -5,6 +5,7 @@
 * for the phpBB Forum Software.
 *
 * @copyright (c) phpBB Limited <https://www.phpbb.com>
+* @copyright (c) Qiaeru <https://qiaeru.com>
 * @license GNU General Public License, version 2 (GPL-2.0)
 *
 * For full copyright and license information, please see
@@ -149,6 +150,6 @@ $lang = array_merge($lang, array(
 	'VIEWING_PROFILE'		=> 'Viewing profile - %s',
 	'VIEW_FACEBOOK_PROFILE'	=> 'View Facebook Profile',
 	'VIEW_SKYPE_PROFILE'	=> 'View Skype Profile',
-	'VIEW_TWITTER_PROFILE'	=> 'View Twitter Profile',
+	'VIEW_TWITTER_PROFILE'	=> 'View X Profile',
 	'VIEW_YOUTUBE_PROFILE'	=> 'View YouTube Profile',
 ));

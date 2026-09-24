@@ -1,4 +1,4 @@
-Subject: Topic reply notification - "{TOPIC_TITLE}"
+Subject: Quoted in "{TOPIC_TITLE}"
 
 Hello {USERNAME},
 
