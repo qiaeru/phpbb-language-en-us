@@ -4,8 +4,8 @@
  *
  * Usage: php bin/americanize.php <phpbb-checkout> <viglink-checkout>
  *
- * <phpbb-checkout> is a clone of https://github.com/phpbb/phpbb at the target
- * release tag (e.g. release-3.3.19), <viglink-checkout> a clone of
+ * <phpbb-checkout> is a checkout of https://github.com/phpbb/phpbb at
+ * extra.phpbb-ref in composer.json, <viglink-checkout> a clone of
  * https://github.com/phpbb-extensions/viglink at the commit that release
  * bundles. Every upstream file is copied with LF line endings and without
  * trailing whitespace; .php and .txt files also get the pack header and

@@ -65,8 +65,10 @@ jobs:
           mkdir -p $PHPBB_VERSION/en/styles/prosilver/theme
       - name: Download phpBB
         run: |
-          RELEASE=$(php -r 'echo json_decode(file_get_contents("composer.json"))->extra->{"phpbb-version"};')
-          git -c advice.detachedHead=false clone --depth 1 "https://github.com/phpbb/phpbb.git" --branch="release-$RELEASE"
+          REF=$(php -r 'echo json_decode(file_get_contents("composer.json"))->extra->{"phpbb-ref"};')
+          git init --quiet phpbb
+          git -C phpbb fetch --quiet --depth 1 https://github.com/phpbb/phpbb.git "$REF"
+          git -C phpbb -c advice.detachedHead=false checkout --quiet FETCH_HEAD
       - name: Move files and directories
         run: |
           mv language $PHPBB_VERSION/$PHPBB_LANGUAGE
@@ -105,8 +107,10 @@ jobs:
           php-version: '8.4'
       - name: Download upstream
         run: |
-          VERSION=$(php -r 'echo json_decode(file_get_contents("composer.json"))->extra->{"phpbb-version"};')
-          git -c advice.detachedHead=false clone --quiet --depth 1 --branch "release-$VERSION" https://github.com/phpbb/phpbb.git ../phpbb
+          REF=$(php -r 'echo json_decode(file_get_contents("composer.json"))->extra->{"phpbb-ref"};')
+          git init --quiet ../phpbb
+          git -C ../phpbb fetch --quiet --depth 1 https://github.com/phpbb/phpbb.git "$REF"
+          git -C ../phpbb -c advice.detachedHead=false checkout --quiet FETCH_HEAD
           git clone --quiet --depth 1 https://github.com/phpbb-extensions/viglink.git ../viglink
       - name: Rebuild the pack
         run: php bin/americanize.php ../phpbb ../viglink

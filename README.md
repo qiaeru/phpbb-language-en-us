@@ -8,7 +8,7 @@ This pack localizes the phpBB 3.3 forum software for American English. phpBB shi
 
 This release supports:
 
-- [phpBB 3.3.19](https://github.com/phpbb/phpbb/releases/tag/release-3.3.19)
+- [phpBB 3.3.19](https://github.com/phpbb/phpbb/releases/tag/release-3.3.19), plus the strings the [3.3.x branch](https://github.com/phpbb/phpbb/tree/3.3.x) has added since
   - Bundled extension:
     - [VigLink](https://github.com/phpbb-extensions/viglink)
 
@@ -20,7 +20,7 @@ This release supports:
 
 ## Building
 
-The pack is generated from phpBB's British English files. To rebuild it for a new phpBB release, clone [phpBB](https://github.com/phpbb/phpbb) at the release tag and [VigLink](https://github.com/phpbb-extensions/viglink), then run:
+The pack is generated from phpBB's British English files. To rebuild it, check out [phpBB](https://github.com/phpbb/phpbb) at the commit or tag in `extra.phpbb-ref` of `composer.json`, clone [VigLink](https://github.com/phpbb-extensions/viglink), then run:
 
 ```sh
 php bin/americanize.php <phpbb-checkout> <viglink-checkout>
