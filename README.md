@@ -2,7 +2,7 @@
 
 [![Validation](https://github.com/qiaeru/phpbb-language-en-us/actions/workflows/validation.yml/badge.svg)](https://github.com/qiaeru/phpbb-language-en-us/actions/workflows/validation.yml)
 
-This pack localizes the phpBB 3.3 forum software for American English. phpBB ships in British English, and the pack keeps the same text with US spelling ("color," "authorize," "canceled") and US date formats ("January 1st, 2007, 1:37 pm").
+This pack localizes the phpBB 3.3 forum software for American English. phpBB ships in British English. The pack switches it to US spelling ("color," "authorize," "canceled") and US date formats ("January 1st, 2007, 1:37 pm"), and fixes grammar mistakes and clumsy wording in the original text.
 
 ## Information
 
