@@ -96,7 +96,7 @@ $lang = array_merge($lang, array(
 	'DISPLAY_OPTIONS'			=> 'Display options',
 
 	'EMPTY_REPORT'					=> 'You must enter a description when selecting this reason.',
-	'EMPTY_TOPICS_REMOVED_WARNING'	=> 'Please note that one or several topics have been removed from the database because they were or became empty.',
+	'EMPTY_TOPICS_REMOVED_WARNING'	=> 'Please note that one or more topics have been removed from the database because they were or became empty.',
 
 	'FEEDBACK'				=> 'Feedback',
 	'FORK'					=> 'Copy',
@@ -203,9 +203,9 @@ $lang = array_merge($lang, array(
 	'MCP_QUEUE'								=> 'Moderation queue',
 	'MCP_QUEUE_APPROVE_DETAILS'				=> 'Approve details',
 	'MCP_QUEUE_UNAPPROVED_POSTS'			=> 'Posts awaiting approval',
-	'MCP_QUEUE_UNAPPROVED_POSTS_EXPLAIN'	=> 'This is a list of all posts which require approving before they will be visible to users.',
+	'MCP_QUEUE_UNAPPROVED_POSTS_EXPLAIN'	=> 'This is a list of all posts which require approval before they will be visible to users.',
 	'MCP_QUEUE_UNAPPROVED_TOPICS'			=> 'Topics awaiting approval',
-	'MCP_QUEUE_UNAPPROVED_TOPICS_EXPLAIN'	=> 'This is a list of all topics which require approving before they will be visible to users.',
+	'MCP_QUEUE_UNAPPROVED_TOPICS_EXPLAIN'	=> 'This is a list of all topics which require approval before they will be visible to users.',
 	'MCP_QUEUE_DELETED_POSTS'				=> 'Deleted posts',
 	'MCP_QUEUE_DELETED_POSTS_EXPLAIN'		=> 'This is a list of all soft deleted posts. You can restore or permanently delete the posts from this screen.',
 	'MCP_QUEUE_DELETED_TOPICS'				=> 'Deleted topics',
@@ -220,7 +220,7 @@ $lang = array_merge($lang, array(
 	'MCP_WARN_USER'			=> 'Warn user',
 
 	'MERGE_POSTS_CONFIRM'	=> 'Are you sure you want to move the selected posts?',
-	'MERGE_TOPIC_EXPLAIN'	=> 'Using the form below you can move selected posts into another topic. The posts will be split from this topic and merged into the other topic. These posts will not be reordered and will appear as if the users posted them to the new topic.<br />Please enter the destination topic id or click on “Select topic” to search for one.',
+	'MERGE_TOPIC_EXPLAIN'	=> 'Using the form below you can move selected posts into another topic. The posts will be split from this topic and merged into the other topic. These posts will not be reordered and will appear as if the users posted them to the new topic.<br />Please enter the destination topic ID or click on “Select topic” to search for one.',
 	'MERGE_TOPIC_ID'		=> 'Destination topic identification number',
 	'MERGE_TOPICS'			=> 'Merge topics',
 	'MERGE_TOPICS_CONFIRM'	=> 'Are you sure you want to merge the selected topics?',
@@ -229,7 +229,7 @@ $lang = array_merge($lang, array(
 	'MODERATE_POST'			=> 'Moderate post',
 	'MOD_OPTIONS'			=> 'Moderator options',
 	'MORE_INFO'				=> 'Further information',
-	'MOST_WARNINGS'			=> 'Users with most warnings',
+	'MOST_WARNINGS'			=> 'Users with the most warnings',
 	'MOVE_TOPIC_CONFIRM'	=> 'Are you sure you want to move the topic into a new forum?',
 	'MOVE_TOPICS'			=> 'Move selected topics',
 	'MOVE_TOPICS_CONFIRM'	=> 'Are you sure you want to move the selected topics into a new forum?',
@@ -238,7 +238,7 @@ $lang = array_merge($lang, array(
 	'NOTIFY_POSTER_DISAPPROVAL'		=> 'Notify poster about disapproval?',
 	'NOTIFY_USER_WARN'				=> 'Notify user about warning?',
 	'NOT_MODERATOR'					=> 'You are not a moderator of this forum.',
-	'NO_DESTINATION_FORUM'			=> 'Please select a forum for destination.',
+	'NO_DESTINATION_FORUM'			=> 'Please select a destination forum.',
 	'NO_DESTINATION_FORUM_FOUND'	=> 'There is no destination forum available.',
 	'NO_ENTRIES'					=> 'No log entries.',
 	'NO_FEEDBACK'					=> 'No feedback exists for this user.',
@@ -414,7 +414,7 @@ $lang = array_merge($lang, array(
 	'WARNED_USERS_EXPLAIN'	=> 'This is a list of users with unexpired warnings issued to them.',
 	'WARNING_PM_BODY'		=> 'The following is a warning which has been issued to you by an administrator or moderator of this site.[quote]%s[/quote]',
 	'WARNING_PM_SUBJECT'	=> 'Board warning issued',
-	'WARNING_POST_DEFAULT'	=> 'This is a warning regarding the following post made by you: %s .',
+	'WARNING_POST_DEFAULT'	=> 'This is a warning regarding the following post made by you: %s.',
 	'NO_WARNINGS'	=> 'No warnings exist.',
 
 	'YOU_SELECTED_TOPIC'	=> 'You selected topic number %d: %s.',
@@ -428,9 +428,9 @@ $lang = array_merge($lang, array(
 		),
 		'DESCRIPTION' => array(
 			'WAREZ'		=> 'The message contains links to illegal or pirated software.',
-			'SPAM'		=> 'The reported message has the only purpose to advertise for a website or another product.',
+			'SPAM'		=> 'The reported message has the sole purpose of advertising a website or another product.',
 			'OFF_TOPIC'	=> 'The reported message is off topic.',
-			'OTHER'		=> 'The reported message does not fit into any other category, please use the further information field.',
+			'OTHER'		=> 'The reported message does not fit into any other category. Please use the further information field.',
 		),
 	),
 ));

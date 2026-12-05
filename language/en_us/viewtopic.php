@@ -61,14 +61,14 @@ $lang = array_merge($lang, array(
 		2	=> 'Last edited by %2$s on %3$s, edited %1$d times in total.',
 	),
 	'EMAIL_TOPIC'			=> 'Email topic',
-	'ERROR_NO_ATTACHMENT'	=> 'The selected attachment does not exist anymore.',
+	'ERROR_NO_ATTACHMENT'	=> 'The selected attachment no longer exists.',
 
 	'FILE_NOT_FOUND_404'	=> 'The file <strong>%s</strong> does not exist.',
 	'FORK_TOPIC'			=> 'Copy topic',
 	'FULL_EDITOR'			=> 'Full Editor &amp; Preview',
 
 	'LINKAGE_FORBIDDEN'		=> 'You are not authorized to view, download or link from/to this site.',
-	'LOGIN_NOTIFY_TOPIC'	=> 'You have been notified about this topic, please log in to view it.',
+	'LOGIN_NOTIFY_TOPIC'	=> 'You have been notified about this topic. Please log in to view it.',
 	'LOGIN_VIEWTOPIC'		=> 'The board requires you to be registered and logged in to view this topic.',
 
 	'MAKE_ANNOUNCE'				=> 'Change to “Announcement”',

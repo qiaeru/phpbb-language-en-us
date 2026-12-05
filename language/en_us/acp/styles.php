@@ -42,7 +42,7 @@ $lang = array_merge($lang, [
 	'ACP_STYLES_EXPLAIN'						=> 'Here you can manage the styles available on your board.<br>Please note you cannot uninstall the “<strong>prosilver</strong>” style as it is phpBB’s default and primary parent style.',
 
 	'CANNOT_BE_INSTALLED'						=> 'Cannot be installed',
-	'CONFIRM_UNINSTALL_STYLES'					=> 'Are you sure you wish to uninstall selected styles?',
+	'CONFIRM_UNINSTALL_STYLES'					=> 'Are you sure you wish to uninstall the selected styles?',
 	'COPYRIGHT'									=> 'Copyright',
 
 	'DEACTIVATE_DEFAULT'						=> 'You cannot deactivate the default style.',
