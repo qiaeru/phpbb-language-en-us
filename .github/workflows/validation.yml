@@ -82,3 +82,26 @@ jobs:
         uses: editorconfig-checker/action-editorconfig-checker@v3.0.0
       - name: Run editorconfig-checker
         run: editorconfig-checker
+
+  generated:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    name: Generated pack
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+      - name: Download upstream
+        run: |
+          VERSION=$(php -r 'echo json_decode(file_get_contents("composer.json"))->extra->{"phpbb-version"};')
+          git -c advice.detachedHead=false clone --quiet --depth 1 --branch "release-$VERSION" https://github.com/phpbb/phpbb.git ../phpbb
+          git clone --quiet --depth 1 https://github.com/phpbb-extensions/viglink.git ../viglink
+      - name: Rebuild the pack
+        run: php bin/americanize.php ../phpbb ../viglink
+      - name: Check that the pack matches bin/americanize.php
+        run: |
+          git status --porcelain
+          test -z "$(git status --porcelain)"
