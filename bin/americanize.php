@@ -182,7 +182,7 @@ function typo_fixes()
 		'Can backup/restore database' => 'Can back up/restore database',
 		'A HTML color' => 'An HTML color',
 		'this title already exist,' => 'this title already exists,',
-		// Help, emails, viglink
+		// Help and emails
 		'at the bottom of page' => 'at the bottom of the page',
 		'that the phpBB Limited has' => 'that phpBB Limited has',
 		'contact the phpBB Limited' => 'contact phpBB Limited',
@@ -214,14 +214,10 @@ function typo_fixes()
 		'the boards IM account' => 'the board’s IM account',
 		'of your phpBB installation' . "\n" . '{U_BOARD}' => 'of your phpBB installation.' . "\n" . '{U_BOARD}',
 		'Hello {USERNAME}' . "\n" => 'Hello {USERNAME},' . "\n",
-		'discretely monetizes' => 'discreetly monetizes',
 		// Corrections the pack already made
 		'publically' => 'publicly',
 		'Role id:' => 'Role ID:',
-		'is third-party service' => 'is a third-party service',
 		// Grammar, wording, and consistency
-		'By choosing to enable VigLink and donating proceeds' => 'By choosing to enable VigLink and donate proceeds',
-		'VigLink convert account link' => 'VigLink Convert account link',
 		'Special categories differ between the way presented within posts' => 'Special categories differ in the way they are presented within posts',
 		'We strongly recommend not to allow scripting' => 'We strongly recommend not allowing scripting',
 		'You do not have the permission to upload files to forum' => 'You do not have permission to upload files to the forum',
