@@ -8,7 +8,7 @@ This pack localizes the phpBB 3.3 forum software for American English. phpBB shi
 
 This release supports:
 
-- [phpBB 3.3.19](https://github.com/phpbb/phpbb/releases/tag/release-3.3.19), plus the strings the [3.3.x branch](https://github.com/phpbb/phpbb/tree/3.3.x) has added since
+- [phpBB 3.3.20](https://github.com/phpbb/phpbb/releases/tag/release-3.3.20)
   - Bundled extension:
     - [VigLink](https://github.com/phpbb-extensions/viglink)
 

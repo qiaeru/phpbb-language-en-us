@@ -110,7 +110,6 @@ function typo_fixes()
 		'This can be anything what you want' => 'This can be anything you want',
 		'These allow you determine' => 'These allow you to determine',
 		'register and login using' => 'register and log in using',
-		'You have to setup apache' => 'You have to set up apache',
 		'specify an URL' => 'specify a URL',
 		'remember it does include http://' => 'remember it does not include http://',
 		'of the users IP' => 'of the user’s IP',
